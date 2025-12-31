@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advanced Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+
+  <div class="game-container">
+    <h1>🐍 Snake Game</h1>
+
+    <div class="top-bar">
+      <span>Score: <span id="score">0</span></span>
+      <span>High: <span id="highScore">0</span></span>
+    </div>
+
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+    <div class="controls">
+      <button id="restartBtn">Restart</button>
+      <button id="darkToggle">Dark Mode</button>
+    </div>
+
+    <p class="info">⬅️ ➡️ ⬆️ ⬇️ | Swipe on mobile | SPACE = Pause</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
